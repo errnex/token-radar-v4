@@ -9,7 +9,7 @@ Baseline to beat (our v3, the current counting entry): dev judge **0.938417** fr
 
 ## Status 2026-12-04 ~08:05 WIB (builder run)
 
-- Built, verified, pushed. Repo https://github.com/errnex/token-radar-v4, commit cf8f8eae512c2215e663c5f8690e1c21647286e9 (14 files, README badges + About homepage + topics set).
+- Built, verified, pushed. Repo https://github.com/errnex/token-radar-v4, submit commit eb43509b44d02b6a13aaae21d1e044b0bb5927b0 (first push cf8f8eae512c2215e663c5f8690e1c21647286e9; second commit adds this status section). 14 files, README badges + About homepage + topics set.
 - Local gate self-check: all pass (198 rows, watchlist covered, ranks 1..198, implied strictly decreasing, farm steps 20..600 chars, screenshots 1440x900 PNG 202-233 KB, dashboard source 26,188 bytes under the 65,536 cap, dossier 917,812 bytes). Two main.ts runs byte-identical.
 - Kit check: 12 passed, 1 failed, 7 skipped. The only failure is thinking_priced (0 usage rows) — the builder is a subagent; usage rows are written only when its run completes. NOT submitted yet: submitting this bundle would be rejected on thinking_priced.
 - To finish (coordinator): after this run ends, run the muse.db SELECT for the builder agent_id ffc06bce-e5b1-417e-b980-de7f94e32fed (plus the coordinator's own 43e17fc8-dff1-4fa5-9b5e-89257c5152bb and any other session agent_ids from bundle --dry-run), re-bundle with --muse-usage, re-run check, then submit with --commit cf8f8eae512c2215e663c5f8690e1c21647286e9, then poll the dev board to >=15 matches and record the dev judge here.
