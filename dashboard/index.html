@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v4: peer-fitted odds, priced farm verdicts</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<header class="top">
+  <div class="brand"><span class="dot"></span><div><h1>TOKEN RADAR <b>v4</b></h1><p class="sub">Pre-token protocols, ranked by implied value. Odds from the peers&rsquo; record. Every verdict priced net per hour.</p></div></div>
+  <div class="stats" id="stats" aria-live="polite"></div>
+</header>
+<nav class="views" id="views" aria-label="Views">
+  <button data-view="board" class="on">Board</button>
+  <button data-view="cohorts">Peer cohorts</button>
+  <button data-view="live">Live tokens</button>
+  <button data-view="method">Method</button>
+</nav>
+<section class="method" id="method"></section>
+<section class="controls" id="controls" aria-label="Filters">
+  <input id="q" type="search" placeholder="Search name or slug" aria-label="Search name or slug">
+  <select id="fCat" aria-label="Category"><option value="">All categories</option></select>
+  <select id="fChain" aria-label="Chain"><option value="">All chains</option></select>
+  <select id="fVerdict" aria-label="Verdict"><option value="">All verdicts</option><option>FARM</option><option>WATCH</option><option>SKIP</option></select>
+  <select id="fSort" aria-label="Sort by">
+    <option value="rank">Sort: rank (implied value)</option>
+    <option value="net">Sort: net $/hour</option>
+    <option value="odds">Sort: launch odds</option>
+    <option value="tvl">Sort: TVL</option>
+    <option value="ev">Sort: expected payout</option>
+    <option value="growth">Sort: 7-day growth</option>
+  </select>
+  <label class="chk"><input id="fWatch" type="checkbox"> Watchlist only</label>
+  <label class="min">Min net $/h <input id="fMinNet" type="number" step="1" value="" placeholder="0"></label>
+  <span class="count" id="count"></span>
+</section>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<section id="detail" aria-label="Protocol detail"></section>
+<section id="cohorts" aria-label="Peer cohorts"></section>
+<section id="live" aria-label="Live tokens"></section>
+<footer class="foot">
+  <p>Snapshot: DefiLlama protocols at or above $5,000,000 TVL, fetched once and sealed; this board reads its figures only. &ldquo;Records no token&rdquo; means the record carries no token, never that the protocol has none. Implied value is this entry&rsquo;s own claim, never make.fun&rsquo;s. A verdict is a priced trade: expected payout against gas, fees and forgone yield, per hour farmed. Not financial advice; check the protocol&rsquo;s own pages before you farm.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
